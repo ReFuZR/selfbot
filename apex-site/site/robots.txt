@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /_qa/
+
+# TODO(owner): once the domain is chosen, add the sitemap line with the full address, e.g.
+# Sitemap: https://YOUR-DOMAIN/sitemap.xml
